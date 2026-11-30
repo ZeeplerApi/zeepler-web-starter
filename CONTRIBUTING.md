@@ -52,7 +52,7 @@ npm run release-check
 unset ZEEPLER_API_KEY
 ```
 
-It opens https://bates-solutions.github.io/zeepler-web-starter/, checks the served CSP, saves the key,
+It opens https://demo.zeepler.com/, checks the served CSP, saves the key,
 runs Test connection and generates the example bin label, then checks the ZPL carries every field.
 Set `ZEEPLER_REGION=ca` for a Canadian account, or `STARTER_URL` to check another copy.
 
