@@ -9,9 +9,9 @@
 
 A small web app to fork as the start of your own zeepler integration: fill in a label, get ZPL back.
 
-[![CI](https://img.shields.io/github/actions/workflow/status/Bates-Solutions/zeepler-web-starter/ci.yml?branch=main&label=CI)](https://github.com/Bates-Solutions/zeepler-web-starter/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/Bates-Solutions/zeepler-web-starter)](https://github.com/Bates-Solutions/zeepler-web-starter/releases)
-[![License: MIT](https://img.shields.io/github/license/Bates-Solutions/zeepler-web-starter)](LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/ZeeplerApi/zeepler-web-starter/ci.yml?branch=main&label=CI)](https://github.com/ZeeplerApi/zeepler-web-starter/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/ZeeplerApi/zeepler-web-starter)](https://github.com/ZeeplerApi/zeepler-web-starter/releases)
+[![License: MIT](https://img.shields.io/github/license/ZeeplerApi/zeepler-web-starter)](LICENSE)
 
 <a href="https://zeepler.com/auth/signup?utm_source=github&utm_medium=readme&utm_campaign=zeepler-web-starter">
   <picture>
@@ -20,7 +20,7 @@ A small web app to fork as the start of your own zeepler integration: fill in a 
   </picture>
 </a>
 
-**Live demo:** https://bates-solutions.github.io/zeepler-web-starter/
+**Live demo:** https://demo.zeepler.com/
 
 [zeepler](https://zeepler.com/?utm_source=github&utm_medium=readme&utm_campaign=zeepler-web-starter)
 turns structured data into printer-ready ZPL for Zebra printers, with no ZPL to learn. This starter
@@ -41,7 +41,7 @@ is reference code for it, meant to be read and changed.
 You need Node.js 26 or later.
 
 ```bash
-git clone https://github.com/Bates-Solutions/zeepler-web-starter.git
+git clone https://github.com/ZeeplerApi/zeepler-web-starter.git
 cd zeepler-web-starter
 npm ci
 npm run dev
