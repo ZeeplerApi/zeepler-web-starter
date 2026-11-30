@@ -1,6 +1,6 @@
 import { defineConfig, devices } from '@playwright/test';
 
-const starterUrl = process.env.STARTER_URL ?? 'https://bates-solutions.github.io/zeepler-web-starter/';
+const starterUrl = process.env.STARTER_URL ?? 'https://demo.zeepler.com/';
 
 /**
  * The release check: the live demo, a real key, a real label. It is run by

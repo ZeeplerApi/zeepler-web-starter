@@ -55,7 +55,7 @@ export default function App() {
         </p>
         <p>
           MIT licensed.{' '}
-          <a className="link" href="https://github.com/Bates-Solutions/zeepler-web-starter">
+          <a className="link" href="https://github.com/ZeeplerApi/zeepler-web-starter">
             Source on GitHub
           </a>
           .
