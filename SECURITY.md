@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Email **info@zeepler.com** with "Security" in the subject. Please do not open a public issue for
+Email **support@zeepler.com** with "Security" in the subject. Please do not open a public issue for
 a vulnerability.
 
 Include what you found, how to reproduce it, and what it lets someone do. You will get a reply
